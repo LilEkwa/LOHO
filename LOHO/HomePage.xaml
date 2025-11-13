@@ -1,0 +1,58 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="LOHO.Views.HomePage"
+             BackgroundColor="White"
+             Title="Accueil">
+
+    <VerticalStackLayout Padding="20" Spacing="20">
+
+        <!-- Search Bar -->
+        <HorizontalStackLayout BackgroundColor="#EEE9F8" Padding="10" Spacing="10" VerticalOptions="Center" >
+            <Frame BackgroundColor="#9B88F9" Padding="10" HorizontalOptions="Start">
+                <Label Text="HL" TextColor="White" FontAttributes="Bold" />
+            </Frame>
+            <Entry Placeholder="Rechercher" HorizontalOptions="FillAndExpand"/>
+            <Image Source="search_icon.png" HeightRequest="20" WidthRequest="20" VerticalOptions="Center"/>
+        </HorizontalStackLayout>
+
+        <!-- New Local Button -->
+        <Frame BackgroundColor="#D7D0F7" Padding="10" CornerRadius="10" HorizontalOptions="FillAndExpand">
+            <HorizontalStackLayout Spacing="15">
+                <Label Text="+ Nouveau Local" FontSize="18" FontAttributes="Bold" TextColor="#7C69F3" VerticalOptions="Center"/>
+                <Image Source="house_new.png" HeightRequest="50" WidthRequest="50"/>
+            </HorizontalStackLayout>
+        </Frame>
+
+        <!-- Section Title -->
+        <Label Text="mes locaux" TextColor="#00008B" FontAttributes="Bold" FontSize="18" HorizontalOptions="Center"/>
+
+        <!-- Locals List -->
+        <VerticalStackLayout Spacing="15">
+
+            <!-- Local 1 -->
+            <Frame BackgroundColor="#D7D0F7" CornerRadius="10" Padding="10" HorizontalOptions="FillAndExpand">
+                <HorizontalStackLayout Spacing="15">
+                    <VerticalStackLayout HorizontalOptions="StartAndExpand">
+                        <Label Text="Nom local" FontAttributes="Bold" TextColor="#4B0082" FontSize="16"/>
+                        <Label Text="Nbres de pieces : 18" TextColor="#4B0082"/>
+                        <Label Text="Lieu : Souza Camoco" TextColor="#4B0082"/>
+                    </VerticalStackLayout>
+                    <Image Source="building1.png" HeightRequest="60" WidthRequest="60"/>
+                </HorizontalStackLayout>
+            </Frame>
+
+            <!-- Local 2 -->
+            <Frame BackgroundColor="#D7D0F7" CornerRadius="10" Padding="10" HorizontalOptions="FillAndExpand">
+                <HorizontalStackLayout Spacing="15">
+                    <VerticalStackLayout HorizontalOptions="StartAndExpand">
+                        <Label Text="Nom local" FontAttributes="Bold" TextColor="#4B0082" FontSize="16"/>
+                        <Label Text="Nbres de pieces : 18" TextColor="#4B0082"/>
+                        <Label Text="Lieu : Souza Camoco" TextColor="#4B0082"/>
+                    </VerticalStackLayout>
+                    <Image Source="house_new.png" HeightRequest="60" WidthRequest="60"/>
+                </HorizontalStackLayout>
+            </Frame>
+
+        </VerticalStackLayout>
+    </VerticalStackLayout>
+</ContentPage>

@@ -1,0 +1,48 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="LOHO.Views.WelcomePage"
+             BackgroundColor="White"
+             Title="Bienvenue">
+
+    <VerticalStackLayout Padding="30" Spacing="30" HorizontalOptions="Center" VerticalOptions="Center">
+
+        <!-- Title -->
+        <Label Text="BIENVENUE" FontAttributes="Bold"
+               FontSize="28"
+               TextColor="#00008B"
+               HorizontalTextAlignment="Center"
+               FontFamily="Arial Black"/>
+        <Label Text="SUR" FontAttributes="Bold"
+               FontSize="28"
+               TextColor="#00008B"
+               HorizontalTextAlignment="Center"
+               FontFamily="Arial Black"/>
+
+        <!-- Circular logo -->
+        <Frame WidthRequest="110" HeightRequest="110" Padding="15" CornerRadius="55"
+               BorderColor="#bbb" HasShadow="True"
+               HorizontalOptions="Center" VerticalOptions="Center">
+            <Image Source="house_logo.png" Aspect="AspectFit"/>
+        </Frame>
+
+        <!-- Illustration Image -->
+        <Image Source="illustration.png" Aspect="AspectFit" HeightRequest="150"/>
+
+        <!-- Description -->
+        <Label Text="Votre application de gestion immobiliere"
+               FontSize="16"
+               TextColor="Black"
+               HorizontalTextAlignment="Center"/>
+
+        <!-- Button -->
+        <Button Text="Commencer"
+                BackgroundColor="#9B88F9"
+                TextColor="White"
+                CornerRadius="15"
+                FontAttributes="Bold"
+                HeightRequest="50"
+                HorizontalOptions="FillAndExpand"
+                Clicked="OnStartClicked" />
+    </VerticalStackLayout>
+
+</ContentPage>
